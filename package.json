@@ -1,0 +1,84 @@
+{
+  "name": "pebble-lullabet",
+  "author": "Valentin Semirulnik",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "pebble": {
+    "displayName": "Lullabet",
+    "uuid": "c7553114-c7bf-4993-b595-b2817a26073a",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "capabilities": [
+      "configurable"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "LANGUAGE"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_WORD_34",
+          "file": "fonts/PTSansNarrow-Bold.ttf",
+          "characterRegex": "[A-ZА-Я]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_WORD_40",
+          "file": "fonts/PTSansNarrow-Bold.ttf",
+          "characterRegex": "[A-ZА-Я]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_WORD_46",
+          "file": "fonts/PTSansNarrow-Bold.ttf",
+          "characterRegex": "[A-ZА-Я]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_WORD_52",
+          "file": "fonts/PTSansNarrow-Bold.ttf",
+          "characterRegex": "[A-ZА-Я]",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_WORD_60",
+          "file": "fonts/PTSansNarrow-Bold.ttf",
+          "characterRegex": "[A-ZА-Я]",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  }
+}

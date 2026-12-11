@@ -1,0 +1,26 @@
+[
+  {
+    "type": "heading",
+    "defaultValue": "Lullabet"
+  },
+  {
+    "type": "section",
+    "items": [
+      {
+        "type": "radiogroup",
+        "messageKey": "LANGUAGE",
+        "label": "Words",
+        "defaultValue": "auto",
+        "options": [
+          { "label": "Same as watch", "value": "auto" },
+          { "label": "Русский", "value": "ru" },
+          { "label": "English", "value": "en" }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "submit",
+    "defaultValue": "Save"
+  }
+]
