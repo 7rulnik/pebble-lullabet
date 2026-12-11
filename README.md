@@ -4,6 +4,8 @@ A Pebble watchapp for the cognitive shuffle sleep technique. It shows one random
 close your eyes, and think of words starting with each of its letters in turn, picturing each one
 for a few seconds.
 
+Get it from the [Pebble app store](https://apps.repebble.com/115ecc66128744d78b65780f).
+
 **Select** or **Down** shows another word. Words come from a shuffled deck, so none repeats until
 the whole list has been shown.
 
