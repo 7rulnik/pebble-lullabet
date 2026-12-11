@@ -42,8 +42,8 @@ build does not regenerate fonts on its own.
 
 ## Store
 
-`store/` holds the app store icons (80×80, 144×144) and screenshots for every platform, in English
-and Russian. Publish with `pebble login`, then `pebble publish`.
+`store/` holds the app store icons (80×80, 144×144) and a screenshot for every platform. Publish
+with `pebble login`, then `pebble publish`.
 
 ## License
 
